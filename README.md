@@ -1,4 +1,4 @@
-## Hi there 👋
+## こんにちは、Hayashi です 👋
 
 <!--
 **Hayashi-0506/Hayashi-0506** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+COACHTECH でフルスタックWeb開発を学習中のWeb系エンジニア志望です。
+
+## 🛠️ 使える技術
+
+<!-- 自分が触ったことのある技術を整理。カテゴリ分けすると見やすい -->
+
+- **バックエンド**: PHP / Laravel
+- **フロントエンド**: HTML5 / CSS / Blade
+- **データベース**: MySQL
+- **その他**: Docker / Git・GitHub
