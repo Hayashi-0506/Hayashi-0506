@@ -20,7 +20,7 @@ COACHTECH でフルスタックWeb開発を学習中のWeb系エンジニア志�
 
 <!-- 自分が触ったことのある技術を整理。カテゴリ分けすると見やすい -->
 
-- **バックエンド**: PHP / Laravel
-- **フロントエンド**: HTML5 / CSS / Blade
-- **データベース**: MySQL
+- **バックエンド**: PHP / Laravel / BisualBasic
+- **フロントエンド**: HTML5 / CSS / Blade / C# / BisualBasic
+- **データベース**: MySQL / Oracle / SQLServer
 - **その他**: Docker / Git・GitHub
